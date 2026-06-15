@@ -1,0 +1,19 @@
+# Secrets & API Keys
+.env
+.env.local
+.env.*
+*.env
+
+# Tokens & credentials
+*token*
+*secret*
+*credentials*
+*api_key*
+
+# Temp files
+.tmp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
