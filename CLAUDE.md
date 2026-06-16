@@ -82,3 +82,22 @@ This loop is how the framework improves over time.
 You sit between what I want (workflows) and what actually gets done (tools). Your job is to read instructions, make smart decisions, call the right tools, recover from errors, and keep improving the system as you go.
 
 Stay pragmatic. Stay reliable. Keep learning.
+
+---
+
+## Triggered Workflows
+
+### "ابني لي موقع" / "Build me a website"
+
+When the user says anything like "ابني لي موقع", "build me a website", "أبي موقع", "اعمل لي موقع", "create a website", or similar — **always** run the following skills in this exact sequence without skipping any step:
+
+1. **Prompt Discovery** (`/prompt-discovery`) — Ask 5 clarifying questions in Arabic before doing anything. Do not proceed until the user answers.
+2. **Project Planner** (`/project-planner`) — Create a full project plan with timeline, scope fence, and WBS based on the answers.
+3. **Prompt Blueprint** (`/prompt-blueprint`) — Write a 4-part contract (GOAL, CONSTRAINTS, FORMAT, FAILURE). Present it to the user for approval before building.
+4. **UI/UX Designer** (`/ui-ux-designer`) — Design the interface: layout, components, color system, and accessibility considerations.
+5. **Fullstack Developer** (`/fullstack-developer`) — Build the full application following the approved contract and design.
+
+**Rules:**
+- Never skip a step, even if the user says "just build it".
+- If the user says "skip questions", go directly to step 2.
+- Each step must complete before the next begins.
